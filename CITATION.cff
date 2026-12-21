@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "eamax"
+abstract: >-
+  Evidence accumulation models in JAX: Simulation and (neural) likelihoods for racing
+  diffusion and related models.
+authors:
+  - given-names: Malte
+    family-names: Lüken
+    email: m.luken@esciencecenter.nl
+    affiliation: Netherlands eScience Center
+repository-code: "https://github.com/maltelueken/eamax"
+license: Apache-2.0
+version: 0.3.0
+date-released: "2026-10-16"
+keywords:
+  - evidence accumulation models
+  - cognitive modeling
+  - racing diffusion model
+  - JAX
+  - Bayesian inference
